@@ -546,6 +546,7 @@
 @media only screen and (min-width: 768px) and (max-width: 991px) {
   .contact-page .row {
     display: block;
+    max-width: 770px;
   }
 }
 
@@ -559,6 +560,23 @@
   }
 }
 
+@media only screen and (min-width: 400px){
+  .contact-page .row{
+    padding-right: 50px;
+  }
+}
+
+@media (min-width: 300px) and (max-width: 400px){
+  .contact-page .row .contact-page__single{
+    width: 5rem;
+  }
+}
+
+@media (max-width: 321px) {
+  .contact-page .row .contact-page__single{
+    height: 50px;
+  }
+}
 
 .contact-one {
   position: relative;
@@ -624,7 +642,7 @@
   height: 155px;
 }
 
-.contact-form__btn-box{
+.contact-form__btn-box {
   margin-top: 80px;
 }
 
@@ -661,6 +679,15 @@
 @media only screen and (min-width: 768px) and (max-width: 991px) {
   .contact-one {
     padding-left: 5px;
+    
+  }
+
+  .contact-one__form-box {
+    padding-right: 70px;
+  }
+  
+  .contact-one .row{
+    padding-right: 60px;
   }
 }
 
@@ -676,22 +703,47 @@
 
   .contact-form__btn {
     margin-left: auto;
- 
+
   }
 
-  .contact-form__input-box.text-message-box{
+  .contact-form__input-box.text-message-box {
     width: 220px;
   }
 
-  .contact-form__btn-box{
+  .contact-form__btn-box {
     width: 15rem;
     margin-left: 20px;
   }
 
 }
 
+@media (min-width: 400px) {
+  .contact-one .contact-one__form-box {
+    width:260px;
+    padding-right: 50px;
+  }
 
   
+}
+
+@media (min-width: 300px) and (max-width: 400px) {
+  .contact-one .contact-one__form-box {
+    width:250px;
+    padding-left: 0px;
+  }
+
+  .contact-one-two {
+    padding-right: 50px;
+    
+  }
+
+
+}
+
+
+
+
+
 .site-footer {
   position: relative;
   display: block;
@@ -1293,38 +1345,38 @@ body.no-scroll {
     height: 80px;
     padding: 0 15px;
   }
-  
+
   .header .img img {
     height: 40px;
   }
-  
+
   .mobile-menu-toggle {
     display: block;
     z-index: 10000;
   }
-  
+
   .header-right {
     display: none;
   }
-  
+
   /* Adjust main header height for mobile */
   .main-header {
     height: 50vh;
   }
-  
+
   .page-header__inner {
     padding: 100px 0 80px;
   }
-  
+
   .page-header__inner h2 {
     font-size: 36px;
     line-height: 46px;
   }
-  
+
   .thm-breadcrumb {
     bottom: -100px;
   }
-  
+
   .thm-breadcrumb li {
     padding: 12px 30px;
     font-size: 12px;
@@ -1338,12 +1390,12 @@ body.no-scroll {
     flex-wrap: wrap;
     justify-content: center;
   }
-  
+
   .contact-page__single {
     flex: 1 1 calc(50% - 30px);
     min-width: 300px;
   }
-  
+
   .section-title__title {
     font-size: 40px;
     line-height: 50px;
@@ -1355,28 +1407,28 @@ body.no-scroll {
   .contact-page .row {
     display: block;
   }
-  
+
   .contact-page__single {
     width: 100%;
     padding: 30px 20px;
   }
-  
+
   .section-title__title {
     font-size: 32px;
     line-height: 42px;
   }
-  
+
   .contact-form__input-box input[type="text"],
   .contact-form__input-box input[type="email"] {
     height: 50px;
     padding-left: 20px;
     padding-right: 20px;
   }
-  
+
   .footer-widget {
     flex: 1 1 100%;
   }
-  
+
   .site-footer__bottom-inner {
     flex-direction: column;
     gap: 15px;
@@ -1392,34 +1444,34 @@ body.no-scroll {
     font-size: 28px;
     line-height: 38px;
   }
-  
+
   .thm-breadcrumb li {
     padding: 10px 20px;
     font-size: 11px;
   }
-  
+
   .contact-page {
     padding: 80px 0 60px;
   }
-  
+
   .contact-one {
     padding: 0 15px 80px;
   }
-  
+
   .contact-form__btn {
     width: 100%;
     max-width: 100%;
   }
 
-  .contact-page__single{
+  .contact-page__single {
     padding: 0 15px 80px;
   }
 
-  .contact-form__input-box{
-    width: 15rem; 
+  .contact-form__input-box {
+    width: 15rem;
   }
 
-  .contact-page__title-box{
+  .contact-page__title-box {
     width: 15rem;
   }
 
@@ -1468,11 +1520,11 @@ body.no-scroll {
   margin: 0;
 }
 
-.mobile-nav > ul > li {
+.mobile-nav>ul>li {
   border-bottom: 1px solid #eee;
 }
 
-.mobile-nav > ul > li > a {
+.mobile-nav>ul>li>a {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1482,11 +1534,11 @@ body.no-scroll {
   font-weight: 500;
 }
 
-.mobile-nav > ul > li > a .dropdown-arrow {
+.mobile-nav>ul>li>a .dropdown-arrow {
   transition: transform 0.3s ease;
 }
 
-.mobile-nav > ul > li > a.active .dropdown-arrow {
+.mobile-nav>ul>li>a.active .dropdown-arrow {
   transform: rotate(180deg);
 }
 
